@@ -1,0 +1,13 @@
+
+body { font-family: Arial, sans-serif; background: #f0f8ff; color: #333; text-align: center; }
+h1 { color: #2c3e50; margin-top: 20px; }
+#card-selector { margin: 20px; }
+.bingo-card { display: inline-block; margin: 20px auto; background: #fff; border: 3px solid #3498db; border-radius: 8px; padding: 10px; }
+.bingo-card table { border-collapse: collapse; margin: auto; }
+.bingo-card td { width: 100px; height: 60px; border: 1px solid #ccc; text-align: center; font-size: 14px; cursor: pointer; background: #ecf0f1; }
+.bingo-card td.marked { background-color: #2ecc71; color: #fff; }
+#word-list { margin-top: 30px; }
+#word-list ul { list-style: none; padding: 0; }
+#word-list li { font-size: 14px; margin: 4px; }
+#bingo-message { position: fixed; top: 40%; left: 50%; transform: translate(-50%, -50%); font-size: 60px; color: #e74c3c; font-weight: bold; background: #fff; padding: 20px; border: 5px solid #e74c3c; border-radius: 10px; display: none; }
+.hidden { display: none; }
